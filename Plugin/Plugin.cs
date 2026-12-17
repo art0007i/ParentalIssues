@@ -40,6 +40,8 @@ public class Plugin : BasePlugin
                     typeof(bool)
                 });
             yield return func;
+            func = AccessTools.Method(typeof(ProtoFlux.Runtimes.Execution.Nodes.FrooxEngine.Slots.CreateSlot), "Do");
+            yield return func;
         }
         public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> codes)
         {
